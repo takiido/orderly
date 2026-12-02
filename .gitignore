@@ -1,0 +1,32 @@
+# Build output
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Secrets and local config
+.env
+*.env.local
+application-local.yml
+application-local.properties
+
+# Docker volumes (if you bind-mount data folders)
+data/
+
+# Test and load-test output
+k6-results/
+*.hprof
