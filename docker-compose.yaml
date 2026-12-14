@@ -143,4 +143,3 @@ volumes:
   kafka_1_data:
   kafka_2_data:
   kafka_3_data:
-
