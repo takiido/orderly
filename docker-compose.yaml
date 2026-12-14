@@ -134,7 +134,7 @@ services:
     environment:
       DYNAMIC_CONFIG_ENABLED: 'true'
     volumes:
-      - ./infra/kafka-ui/config.yml:/etc/kafkaui/dynamic_config.yaml
+      - ./infra/kafka-ui/config.yml:/etc/kafkaui/dynamic_config.yaml:Z
 
 volumes:
   inventory_data:
